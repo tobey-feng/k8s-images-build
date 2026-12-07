@@ -1,1 +1,1 @@
-FROM tduckcloud/tduck-platform
+FROM registry.k8s.io/coredns/coredns:v1.14.6
