@@ -1,1 +1,1 @@
-FROM registry.k8s.io/coredns/coredns:v1.14.6
+FROM docker.io/rancher/local-path-provisioner:v0.0.39
