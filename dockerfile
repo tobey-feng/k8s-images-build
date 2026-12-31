@@ -1,1 +1,1 @@
-FROM docker.io/busybox:latest
+FROM registry.k8s.io/kubectl:v1.37.3
