@@ -1,1 +1,1 @@
-FROM docker.io/library/busybox:1.38.0
+FROM docker.io/grafana/grafana:13.4.1-distroless
